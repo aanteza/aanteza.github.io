@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://aanteza.github.io/al-folio/sitemap.xml
+Sitemap: https://aanteza.github.io/sitemap.xml
